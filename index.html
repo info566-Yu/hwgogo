@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<title>江南吃貨盛宴 6 天 5 夜深度全覽團</title>
+<style>
+    body {
+        font-family: "Microsoft JhengHei", "Apple LiGothic Medium", sans-serif;
+        color: #333333;
+        line-height: 1.6;
+        max-width: 900px;
+        margin: 20px auto;
+        padding: 0 20px;
+        font-size: 15px;
+    }
+
+    /* 頂部基本資料卡 */
+    .meta-box {
+        background-color: #f9f9f9;
+        border: 1px solid #dddddd;
+        border-left: 5px solid #cc0000;
+        padding: 15px;
+        margin-bottom: 30px;
+        border-radius: 4px;
+    }
+    .meta-table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+    .meta-table td {
+        padding: 6px 10px;
+        vertical-align: top;
+    }
+    .meta-label {
+        font-weight: bold;
+        color: #cc0000;
+        width: 120px;
+    }
+
+    /* 每日大標題區 */
+    .day-header {
+        margin-top: 40px;
+        margin-bottom: 20px;
+        border-bottom: 2px solid #eaeaea;
+        padding-bottom: 10px;
+    }
+    .day-badge {
+        background-color: #f5eedc;
+        color: #b8860b;
+        padding: 3px 10px;
+        font-size: 13px;
+        border-radius: 20px;
+        font-weight: bold;
+    }
+    .day-title {
+        font-size: 22px;
+        font-weight: bold;
+        margin: 10px 0 5px 0;
+        color: #222222;
+    }
+    .day-route {
+        font-size: 14px;
+        color: #666666;
+        margin: 0;
+    }
+
+    /* 今日亮點 */
+    .highlight-section {
+        margin-bottom: 25px;
+    }
+    .highlight-title {
+        font-size: 16px;
+        font-weight: bold;
+        color: #333333;
+        margin-bottom: 8px;
+    }
+    .highlight-box {
+        background-color: #f8f9fa;
+        border: 1px solid #e9ecef;
+        padding: 18px;
+        border-radius: 8px;
+        color: #495057;
+    }
+
+    /* 時間軸表格樣式 */
+    .section-title {
+        font-size: 16px;
+        font-weight: bold;
+        margin-bottom: 12px;
+        color: #333333;
+    }
+    .timeline-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 30px;
+    }
+    .timeline-table th {
+        background-color: #f8f9fa;
+        color: #495057;
+        font-weight: bold;
+        padding: 12px 10px;
+        text-align: left;
+        border-bottom: 2px solid #dee2e6;
+    }
+    .timeline-table td {
+        padding: 15px 10px;
+        border-bottom: 1px solid #efefef;
+        vertical-align: middle;
+    }
+    .time-col {
+        width: 110px;
+        font-weight: bold;
+        color: #333333;
+    }
+    .spot-col {
+        width: 220px;
+        font-weight: bold;
+        color: #222222;
+    }
+    .trans-col {
+        width: 80px;
+        text-align: center;
+    }
+    
+    /* 交通標籤樣式 */
+    .badge-trans {
+        display: inline-block;
+        padding: 6px 10px;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: bold;
+        text-align: center;
+        line-height: 1.2;
+    }
+    .trans-walk { background-color: #edf7ed; color: #1e4620; }
+    .trans-car { background-color: #e3f2fd; color: #0d47a1; }
+    .trans-boat { background-color: #f1f8e9; color: #33691e; }
+    .trans-hotel { background-color: #f3e5f5; color: #4a148c; }
+
+    /* 吃貨導遊美食指南區塊 */
+    .food-box {
+        border: 1px solid #e0e0e0;
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 15px;
+        background-color: #ffffff;
+    }
+    .food-item-title {
+        font-size: 16px;
+        font-weight: bold;
+        color: #333333;
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+    }
+    .food-icon {
+        color: #ff9800;
+        margin-right: 8px;
+        font-weight: bold;
+    }
+    .food-tag {
+        background-color: #f5f5f5;
+        color: #666666;
+        font-size: 12px;
+        padding: 2px 8px;
+        border-radius: 4px;
+        margin-left: 10px;
+        font-weight: normal;
+    }
+    .food-desc {
+        font-size: 14.5px;
+        color: #555555;
+        margin-bottom: 10px;
+    }
+    .food-tips {
+        font-size: 13.5px;
+        color: #2e7d32;
+        margin: 4px 0;
+    }
+    .food-avoid {
+        font-size: 13.5px;
+        color: #c62828;
+        margin: 4px 0;
+    }
+
+    /* 導遊貼心小叮嚀 */
+    .tips-box {
+        background-color: #fffde7;
+        border: 1px solid #fff59d;
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 40px;
+    }
+    .tips-box-title {
+        font-size: 16px;
+        font-weight: bold;
+        color: #554d00;
+        margin-bottom: 12px;
+    }
+    .tips-list {
+        margin: 0;
+        padding-left: 20px;
+        font-size: 14.5px;
+        color: #555555;
+    }
+    .tips-list li {
+        margin-bottom: 8px;
+    }
+    
+    .text-orange { color: #ff9800; font-weight: bold; }
+    .text-red { color: #d32f2f; font-weight: bold; }
+</style>
+</head>
+<body>
+
+<div class="meta-box">
+    <table class="meta-table">
+        <tr>
+            <td class="meta-label">出發日期：</td>
+            <td>7/3 (五) ～ 7/8 (三) 共 6 天 5 夜</td>
+            <td class="meta-label">成員結構：</td>
+            <td>5位大人、2位小孩（定點深度舒適團）</td>
+        </tr>
+        <tr>
+            <td class="meta-label">去程航班：</td>
+            <td>長榮航空 BR712 ｜ 09:55 台北(TPE) → 12:05 上海浦東(PVG)</td>
+            <td class="meta-label">交通條件：</td>
+            <td>D1-D3 全程專屬包車接送；D4-D6 市區定點搭配計程車/地鐵</td>
+        </tr>
+        <tr>
+            <td class="meta-label">回程航班：</td>
+            <td>長榮航空 BR771 ｜ 19:40 上海虹橋(SHA) → 21:45 台北(TPE)</td>
+            <td class="meta-label">導遊隨筆：</td>
+            <td>精選小紅書與大眾點評老饕爆款，行程動線順暢不繞路，長輩不累、小孩盡興。</td>
+        </tr>
+    </table>
+</div>
+
+<div class="day-header">
+    <span class="day-badge">Day 1 · 7/3 (五)</span>
+    <h2 class="day-title">煙雨江南畫中遊，西湖專車舒適行</h2>
+    <p class="day-route">上海浦東機場 → 杭州飯店 Check-in → 西湖游船巡禮 → 雷峰夕照</p>
+</div>
+
+<div class="highlight-section">
+    <div class="highlight-title">今日亮點</div>
+    <div class="highlight-box">
+        航班降落後專屬私家包車接機，免去拖行李轉車奔波之苦。午後以最省力、最愜意的方式巡航西湖，免除烈日徒步，隨後搭乘高空電梯登上雷峰塔俯瞰西湖全景，為江南之旅揭開序幕。
+    </div>
+</div>
+
+<div class="section-title">時間軸行程表</div>
+<table class="timeline-table">
+    <thead>
+        <tr>
+            <th class="time-col">時間</th>
+            <th class="spot-col">景點 / 活動</th>
+            <th class="trans-col">交通</th>
+            <th>特色說明</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td class="time-col">09:55-12:05</td>
+            <td class="spot-col">台北 → 上海浦東機場</td>
+            <td class="trans-col">無</td>
+            <td>搭乘長榮豪華客機。抵達浦東國際機場後，由專屬司機於接機大廳迎接。</td>
+        </tr>
+        <tr>
+            <td class="time-col">12:30-15:30</td>
+            <td class="spot-col">浦東機場 → 杭州飯店</td>
+            <td class="trans-col"><span class="badge-trans trans-car">包車</span></td>
+            <td>全程高速直奔杭州（車程約 <b>2.5~3 小時</b>），行李隨車。車上備有江南點心與充足飲用水，長輩與小孩可在車上舒適補眠休息。</td>
+        </tr>
+        <tr>
+            <td class="time-col">15:30-16:00</td>
+            <td class="spot-col">祺悅宋胤飯店 Check-in</td>
+            <td class="trans-col"><span class="badge-trans trans-walk">步行</span></td>
+            <td>飯店位於<b>湖濱銀泰in77</b>繁華商圈，下樓即達西湖。進房辦理入住並稍作梳洗。</td>
+        </tr>
+        <tr>
+            <td class="time-col">16:00-17:30</td>
+            <td class="spot-col">西湖巡航（湖濱碼頭路線）</td>
+            <td class="trans-col"><span class="badge-trans trans-boat">景區船</span></td>
+            <td>由最省力的湖濱碼頭登豪華游船，省去環湖徒步。微風徐徐，欣賞「水光瀲灩晴方好」的西湖絕景，小孩拍照最開心。</td>
+        </tr>
+        <tr>
+            <td class="time-col">17:30-18:45</td>
+            <td class="spot-col">雷峰塔（免爬梯夕照全景）</td>
+            <td class="trans-col"><span class="badge-trans trans-car">包車</span></td>
+            <td>專車接送至雷峰塔下。景區內貼心設有<b>無障礙手扶梯與博愛電梯</b>，長輩完全不費體力，輕鬆登頂俯瞰西湖全景與絕美落日。</td>
+        </tr>
+        <tr>
+            <td class="time-col">19:00-21:00</td>
+            <td class="spot-col">晚宴：在地杭幫菜名店</td>
+            <td class="trans-col"><span class="badge-trans trans-walk">步行</span></td>
+            <td>詳見下方美食指南↓</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="section-title">吃貨導遊美食指南</div>
+<div class="food-box">
+    <div class="food-item-title"><span class="food-icon">🍴</span> 老杭幫特色私房菜（西湖湖濱店）<span class="food-tag">晚餐</span></div>
+    <div class="food-desc">西湖邊正宗的杭幫老字號，環境乾淨、冷氣強勁，非常適合家庭包廂聚餐。</div>
+    <div class="food-tips">💡 <b>招牌菜必點</b>：<span class="text-orange">【杭幫茶香雞】</span>烤得皮酥肉嫩，帶有淡淡龍井茶香，手撕即開，小孩最愛；<span class="text-orange">【東坡肉】</span>肥而不膩、入口入味，極度軟爛適合長輩；<span class="text-orange">【片兒川】</span>杭州在地招牌湯麵，雪菜爽口、筍片鮮美，湯頭十分暖胃。</div>
+    <div class="food-avoid">⚠️ <b>避坑指南</b>：西湖沿岸許多拉客的「野導遊」推薦的黑店餐廳千萬別去。本行程已提前為家族甄選大眾點評高分、官方統一管理的名店。</div>
+    <div class="food-tips">👍 <b>大眾點評提示</b>：可在入座時向店員出示大眾點評App，通常有 <b>7.8 折至 8.5 折</b> 的家庭多人常規團購套餐，比現場單點划算許多。</div>
+</div>
+
+<div class="tips-box">
+    <div class="tips-box-title">ℹ️ 導遊貼心小叮嚀</div>
+    <ul class="tips-list">
+        <li><b>長途車程調配</b>：機場至杭州車程較長，中途會停靠大型服務區。服務區內設有乾淨的無障礙廁所，屆時會提醒長輩與小朋友下車活動筋骨、上洗手間。</li>
+        <li><b>雷峰塔無障礙指引</b>：雷峰塔內部建有現代化觀景電梯。攜帶嬰兒車的家庭，可直接走博愛綠色通道搭乘電梯，不需抬車，非常省力。</li>
+    </ul>
+</div>
+
+
+<div class="day-header">
+    <span class="day-badge">Day 2 · 7/4 (六)</span>
+    <h2 class="day-title">銀泰午饗慢啟程，西溪大船續烏鎮</h2>
+    <p class="day-route">銀泰in77晨逛與午餐 ➔ 13:00準時出發西溪濕地 ➔ 烏鎮西柵入住 ➔ 夜遊搖櫓船</p>
+</div>
+
+<div class="highlight-section">
+    <div class="highlight-title">今日亮點</div>
+    <div class="highlight-box">
+        上午享受銀泰in77的悠閒與頂級手信採購，並在商圈內舒適享用精緻午餐。<b>13:00 準時包車出發</b>，前往西溪濕地體驗最精華的大船環線。傍晚尊榮直奔江南第一水鄉烏鎮，換乘搖櫓船沉醉於夢幻夜景中。
+    </div>
+</div>
+
+<div class="section-title">時間軸行程表</div>
+<table class="timeline-table">
+    <thead>
+        <tr>
+            <th class="time-col">時間</th>
+            <th class="spot-col">景點 / 活動</th>
+            <th class="trans-col">交通</th>
+            <th>特色說明</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td class="time-col">09:00-11:30</td>
+            <td class="spot-col">銀泰in77 晨逛放鬆</td>
+            <td class="trans-col"><span class="badge-trans trans-walk">步行</span></td>
+            <td>飯店就在銀泰樓上，吃完早餐後輕鬆逛 <b>B1-1F 超市與名店手信區</b>，出發烏鎮前補足零食飲料與水果。</td>
+        </tr>
+        <tr>
+            <td class="time-col">11:30-13:00</td>
+            <td class="spot-col">湖濱商圈精緻午餐</td>
+            <td class="trans-col"><span class="badge-trans trans-walk">步行</span></td>
+            <td>在冷氣強勁的銀泰商圈內享用精美午膳（餐飲細節詳見美食指南↓），免除日曬。</td>
+        </tr>
+        <tr>
+            <td class="time-col">13:00-13:30</td>
+            <td class="spot-col">13:00準時出發西溪濕地</td>
+            <td class="trans-col"><span class="badge-trans trans-car">包車</span></td>
+            <td>飯店打包行李隨專車出發，約 <b>25 分鐘</b>直達西溪周家村碼頭，行李安心留車上。</td>
+        </tr>
+        <tr>
+            <td class="time-col">13:30-15:00</td>
+            <td class="spot-col">西溪濕地大船精華環線</td>
+            <td class="trans-col"><span class="badge-trans trans-boat">景區大船</span></td>
+            <td>走最輕鬆的「周家村 ➔ 深潭口」往返大船線，不費體力。夏日蘆葦翠綠、水鳥成群，可在深潭口下船打卡龍舟文化。</td>
+        </tr>
+        <tr>
+            <td class="time-col">15:00-16:30</td>
+            <td class="spot-col">西溪濕地 ➔ 烏鎮西柵</td>
+            <td class="trans-col"><span class="badge-trans trans-car">包車</span></td>
+            <td>車程約 <b>1.5 小時</b>（行經申嘉湖高速）。這段車程是長輩與小朋友的最佳午睡時間。車上備有在地特色點心【定勝糕】。</td>
+        </tr>
+        <tr>
+            <td class="time-col">16:30-17:30</td>
+            <td class="spot-col">嘉緣瑞庭飯店 Check-in</td>
+            <td class="trans-col"><span class="badge-trans trans-walk">景區步行</span></td>
+            <td>飯店緊鄰西柵景區，設施新穎、房間寬敞。換上最舒適的休閒鞋，準備入園。</td>
+        </tr>
+        <tr>
+            <td class="time-col">17:30-19:00</td>
+            <td class="spot-col">西柵晚餐（書生羊肉麵）</td>
+            <td class="trans-col"><span class="badge-trans trans-walk">步行</span></td>
+            <td>詳見下方美食指南↓</td>
+        </tr>
+        <tr>
+            <td class="time-col">19:00-21:00</td>
+            <td class="spot-col">夜遊烏鎮西柵與搖櫓船</td>
+            <td class="trans-col"><span class="badge-trans trans-boat">搖船</span></td>
+            <td>夜幕低垂，西柵花燈初上。安排西柵碼頭乘坐<b>【水上搖櫓船】（20-30分鐘）</b>，看盡萬家燈火的夢幻枕水人家。</td>
+        </tr>
+        <tr>
+            <td class="time-col">21:00-22:00</td>
+            <td class="spot-col">宵夜享受：吳媽餛飩</td>
+            <td class="trans-col"><span class="badge-trans trans-walk">步行</span></td>
+            <td>品嚐西柵景區內熱呼呼的皮薄大餡湯餛飩，溫暖身心。</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="section-title">吃貨導遊美食指南</div>
+<div class="food-box">
+    <div class="food-item-title"><span class="food-icon">🍴</span> 杭幫名廚/精緻中餐（銀泰in77店）<span class="food-tag">午餐</span></div>
+    <div class="food-desc">商圈內高端舒適的江南餐飲。必點：<span class="text-orange">【龍井蝦仁】</span>茶香濃郁、蝦仁Q彈，清爽無負擔，適合小孩補充營養；<span class="text-orange">【西湖醋魚（改良版）】</span>酸甜開胃，肉質細嫩。</div>
+</div>
+
+<div class="food-box">
+    <div class="food-item-title"><span class="food-icon">🍴</span> 書生羊肉麵（烏鎮西柵老街店）<span class="food-tag">晚餐</span></div>
+    <div class="food-desc">烏鎮最具代表性的在地元氣主食。</div>
+    <div class="food-tips">💡 <b>招牌必點</b>：<span class="text-orange">【白湯羊肉麵】</span>用新鮮羊骨熬至奶白，不腥不羶，上桌前淋一勺豬油蔥花，鮮美無比；老饕推薦加點一碟<span class="text-orange">【紅燒羊肉】</span>，肉質酥爛入味。長輩不喝酒可點一碗傳統薑汁豆腐花。</div>
+    <div class="food-avoid">⚠️ <b>避坑指南</b>：部分沿街店家推銷的「99元觀光套票」性價比極低，直接進店單點麵品與小菜（人均約35-50元）最划算。</div>
+</div>
+
+<div class="tips-box">
+    <div class="tips-box-title">ℹ️ 體力調配與注意事項</div>
+    <ol class="tips-list">
+        <li><b>出發時間掌控</b>：13:00 準時從銀泰離開能完美錯開景區午後的旅行團高峰，讓西溪濕地遊覽更從容。</li>
+        <li><b>防蚊工作不可少</b>：7月的西溪濕地綠蔭茂密、水岸廣闊，上大船前請務必幫長輩小孩噴好防蚊液。</li>
+        <li><b>古鎮石板路提醒</b>：烏鎮西柵景區內保留許多傳統石板路，推嬰兒車可能會有些許顛簸，長輩晚間散步請放慢腳步，務必穿著防滑運動鞋。</li>
+    </ol>
+</div>
+
+
+<div class="day-header">
+    <span class="day-badge">Day 3 · 7/5 (日)</span>
+    <h2 class="day-title">西柵漫遊享午饗，1300啟程會西塘</h2>
+    <p class="day-route">西柵清晨漫步與午餐 ➔ 13:00準時前往西塘古鎮 ➔ 前往上海浦東入住宿</p>
+</div>
+
+<div class="highlight-section">
+    <div class="highlight-title">今日亮點</div>
+    <div class="highlight-box">
+        清晨享受沒有一日遊旅客的烏鎮靜謐時光，慢步草木本色染坊與昭明書院。在西柵內優雅享用完特色水鄉午餐後，<b>13:00 準時啟程</b>前往以千米煙雨長廊著稱的西塘古鎮。傍晚包車直達上海雲和夜泊飯店，安穩舒適。
+    </div>
+</div>
+
+<div class="section-title">時間軸行程表</div>
+<table class="timeline-table">
+    <thead>
+        <tr>
+            <th class="time-col">時間</th>
+            <th class="spot-col">景點 / 活動</th>
+            <th class="trans-col">交通</th>
+            <th>特色說明</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td class="time-col">07:30-11:30</td>
+            <td class="spot-col">烏鎮西柵晨間慢遊與拍照</td>
+            <td class="trans-col"><span class="badge-trans trans-walk">步行</span></td>
+            <td>早起享受薄霧繚繞的古鎮清晨。推薦路線：西市河邊廊棚 ➔ 草木本色染坊（看巨幅藍印花布隨風飄揚，拍照極美） ➔ 昭明書院，避開喧囂人潮。</td>
+        </tr>
+        <tr>
+            <td class="time-col">11:30-13:00</td>
+            <td class="spot-col">西柵景區私房午餐</td>
+            <td class="trans-col"><span class="badge-trans trans-walk">步行</span></td>
+            <td>在古鎮臨河餐廳享用精緻的枕水人家私房菜（詳見美食指南↓），13:00 前辦理退房與行李裝車。</td>
+        </tr>
+        <tr>
+            <td class="time-col">13:00-14:00</td>
+            <td class="spot-col">13:00準時退房前往西塘古鎮</td>
+            <td class="trans-col"><span class="badge-trans trans-car">包車</span></td>
+            <td>包車隨車行李移動，車程約 <b>50-60 分鐘</b>（走嘉善方向）。抵達西塘後行李寄放於官方寄存處。</td>
+        </tr>
+        <tr>
+            <td class="time-col">14:00-16:00</td>
+            <td class="spot-col">西塘古鎮（煙雨長廊、永寧橋）</td>
+            <td class="trans-col"><span class="badge-trans trans-walk">景區步行</span></td>
+            <td>遊覽電影《不可能的任務3》取景地。西塘擁有長達 <b>2,000 米</b>的煙雨長廊，頂部皆有遮蔽，夏日漫步可完美遮陽擋雨，走起來毫不費力。</td>
+        </tr>
+        <tr>
+            <td class="time-col">16:00-16:30</td>
+            <td class="spot-col">古鎮下午茶點心採購</td>
+            <td class="trans-col"><span class="badge-trans trans-walk">步行</span></td>
+            <td>沿著老街外帶採購指定美食（管老太臭豆腐、送子得糕），隨後步行至景區出口乘車。</td>
+        </tr>
+        <tr>
+            <td class="time-col">16:30-18:30</td>
+            <td class="spot-col">西塘古鎮 ➔ 上海浦東飯店</td>
+            <td class="trans-col"><span class="badge-trans trans-car">包車</span></td>
+            <td>跨省較長車程（約 2 小時），這段時間正是絕佳的下午補眠期。長輩與小朋友可在豪華包車內安穩睡午覺、儲備明日迪士尼的體力。</td>
+        </tr>
+        <tr>
+            <td class="time-col">18:30-19:00</td>
+            <td class="spot-col">雲和夜泊飯店 Check-in</td>
+            <td class="trans-col"><span class="badge-trans trans-hotel">飯店</span></td>
+            <td>登記入住上海浦東機場店。此飯店以極致貼心服務著稱，<b>現場第一時間預約明日迪士尼免費接駁巴士首班車</b>。</td>
+        </tr>
+        <tr>
+            <td class="time-col">19:30</td>
+            <td class="spot-col">飯店中餐廳晚餐或客房外賣</td>
+            <td class="trans-col">無</td>
+            <td>今晚在飯店內輕鬆用餐，或使用美團App點選周邊爆款外賣，吃飽後早點泡澡休息。</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="section-title">吃貨導遊美食指南</div>
+<div class="food-box">
+    <div class="food-item-title"><span class="food-icon">🍴</span> 烏鎮民居特色私房菜（西柵臨河店）<span class="food-tag">午餐</span></div>
+    <div class="food-desc">景區內官方統一管理的獨立包廂餐廳，免受街邊蚊蟲干擾。</div>
+    <div class="food-tips">💡 <b>招牌菜必點</b>：<span class="text-orange">【烏鎮醬鴨】</span>皮酥肉嫩、甜鹹適中，骨酥至極；<span class="text-orange">【清炒河蝦仁】</span>爽滑Q彈，極對小朋友的胃口；再搭配一碗鮮甜暖胃的<span class="text-orange">【原湯土雞煲】</span>。</div>
+</div>
+
+<div class="food-box">
+    <div class="food-item-title"><span class="food-icon">🍴</span> 管老太臭豆腐 + 送子得糕（西塘必吃地標點心）<span class="food-tag">下午茶點心</span></div>
+    <div class="food-desc">西塘古鎮流傳千年的經典街頭小吃風味。</div>
+    <div class="food-tips">💡 <b>招牌菜必點</b>：<span class="text-orange">【管老太臭豆腐】</span>外脆內嫩、臭而不腥，蘸上特製甜辣醬一絕，每串僅5元，小朋友也能放心嘗試；<span class="text-orange">【送子得糕】</span>純米手工製成，口感白嫩軟糯、微甜不膩，現蒸現吃香氣四溢，象徵吉祥如意。</div>
+    <div class="food-tips">👍 <b>小紅書打卡提示</b>：西街中段的管老太正宗店排隊較長，建議家庭成員分工，一組排隊、一組在旁邊的美人靠木椅上歇息。</div>
+</div>
+
+<div class="tips-box">
+    <div class="tips-box-title">ℹ Honor 雙古鎮銜接體力調配秘訣</div>
+    <ol class="tips-list">
+        <li><b>13:00 節點優勢</b>：中午在烏鎮西柵吃飽飽、13:00 準時發車，到西塘剛好 14:00 避開正中午最烈日曬，走廊棚最為涼爽。</li>
+        <li><b>美人靠隨時歇腳</b>：西塘的煙雨長廊沿河設有大量帶靠背的木質靠椅（美人靠），長輩或小孩走累了隨時能坐下吹吹河風、欣賞水鄉景致。</li>
+        <li><b>迪士尼班車預約</b>：抵達上海雲和夜泊飯店辦理 Check-in 時，請務必立刻在櫃台白板處登記隔天一早前往迪士尼的免費班車，首班車最利於提早入園避開人潮。</li>
+    </ol>
+</div>
+
+
+<div class="day-header">
+    <span class="day-badge">Day 4 · 7/6 (一)</span>
+    <h2 class="day-title">點亮心中奇夢，全日奇幻迪士尼</h2>
+    <p class="day-route">飯店專車直達 ➔ 上海迪士尼樂園全日遊 ➔ 幻影秀煙火 ➔ 專車返宿</p>
+</div>
+
+<div class="highlight-section">
+    <div class="highlight-title">今日亮點</div>
+    <div class="highlight-box">
+        全天沉浸在童話世界中。利用飯店免費接駁車輕鬆往返，專為家庭規劃老少咸宜流暢路線，避開刺激項目，主攻城堡、奇幻花園與大型高冷氣室內劇場表演，夜晚在中軸線黃金視角觀賞震撼煙火。
+    </div>
+</div>
+
+<div class="section-title">時間軸行程表</div>
+<table class="timeline-table">
+    <thead>
+        <tr>
+            <th class="time-col">時間</th>
+            <th class="spot-col">景點 / 活動</th>
+            <th class="trans-col">交通</th>
+            <th>特色說明</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td class="time-col">07:15-07:45</td>
+            <td class="spot-col">飯店 → 迪士尼樂園大門</td>
+            <td class="trans-col"><span class="badge-trans trans-hotel">接駁車</span></td>
+            <td>搭乘雲和夜泊飯店首班尊榮接駁大巴直達樂園，免除轉乘地鐵與昂貴的景區停車費。</td>
+        </tr>
+        <tr>
+            <td class="time-col">08:00-12:00</td>
+            <td class="spot-col">迪士尼樂園（上午場）</td>
+            <td class="trans-col"><span class="badge-trans trans-walk">步行</span></td>
+            <td>入園主攻<b>「明日世界」與「夢幻世界」</b>。首衝【巴斯光年星際營救】、【小熊維尼歷險記】。排隊時間短且無刺激性，大人小孩皆大歡喜。</td>
+        </tr>
+        <tr>
+            <td class="time-col">12:00-13:30</td>
+            <td class="spot-col">午餐：巴波薩燒烤</td>
+            <td class="trans-col"><span class="badge-trans trans-walk">步行</span></td>
+            <td>詳見下方美食指南↓</td>
+        </tr>
+        <tr>
+            <td class="time-col">13:30-16:00</td>
+            <td class="spot-col">米奇童話專列 + 室內劇場</td>
+            <td class="trans-col"><span class="badge-trans trans-walk">步行</span></td>
+            <td><b>14:00</b> 觀賞精彩絕倫的日間花車巡遊；隨後進入高冷氣劇場觀賞【風暴來臨：傑克船長驚天特技大冒險】，兼顧避暑與休息。</td>
+        </tr>
+        <tr>
+            <td class="time-col">16:00-20:00</td>
+            <td class="spot-col">迪士尼樂園（下午場）</td>
+            <td class="trans-col"><span class="badge-trans trans-walk">步行</span></td>
+            <td>漫步「奇想花園」，遊玩【加勒比海盜：沉落寶藏之戰】（頂級裸眼3D效果，無離心力，長輩與孩子評分最高項目）。</td>
+        </tr>
+        <tr>
+            <td class="time-col">20:00-20:40</td>
+            <td class="spot-col">奇夢之光幻影秀（煙火）</td>
+            <td class="trans-col"><span class="badge-trans trans-walk">步行</span></td>
+            <td>於導遊推薦的<b>奇想花園後方中軸線</b>就座，視野開闊，避免前排過度擁擠，安穩欣賞璀璨城堡夜景。</td>
+        </tr>
+        <tr>
+            <td class="time-col">21:15-21:45</td>
+            <td class="spot-col">樂園大門 → 返回飯店</td>
+            <td class="trans-col"><span class="badge-trans trans-hotel">接駁車</span></td>
+            <td>依約定時間步行至大巴停靠區，搭乘專車返回雲和夜泊飯店，享用飯店提供的貼心深夜精緻夜宵小點。</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="section-title">吃貨導遊美食指南</div>
+<div class="food-box">
+    <div class="food-item-title"><span class="food-icon">🍴</span> 寶藏灣主題區 ｜ 巴波薩燒烤<span class="food-tag">午餐</span></div>
+    <div class="food-desc">樂園內極受好評的特色海盜主題餐廳，空間極大、座位充足，中午冷氣強力開放。</div>
+    <div class="food-tips">💡 <b>招牌菜必點</b>：<span class="text-orange">【巴波薩烤豬肋排配米飯】</span>分量極大，肉質酥爛脫骨，甜滋滋的特調醬汁深受小朋友喜愛；<span class="text-orange">【烤雞腿飯】</span>雞腿油亮多汁，搭配熱騰騰的白米飯，最符合台灣長輩的亞洲胃。</div>
+    <div class="food-tips">👍 <b>官方App提示</b>：出發前一晚務必下載官方「上海迪士尼度假區」App。可在App內提前預購餐飲優惠券套票（如雙人/三人套餐折價券），現場掃碼核銷可省下可觀的餐飲開銷。</div>
+</div>
+
+<div class="tips-box">
+    <div class="tips-box-title">ℹ️ 導遊貼心小叮嚀</div>
+    <ul class="tips-list">
+        <li><b>推車不可或缺</b>：迪士尼全天步行步數輕易破萬。強烈建議在入園處租借「迪士尼官方童車/嬰兒車」（或自備），即便大孩子走累了也能坐在車上休息。</li>
+        <li><b>黃金避暑時間</b>：中午 <b>12:00-14:00</b> 太陽最烈，切勿在戶外排隊。請安排進巴波薩燒烤用餐，或是觀賞室內冷氣劇場表演（如冰雪奇緣歡唱盛會），完美避暑。</li>
+    </ul>
+</div>
+
+
+<div class="day-header">
+    <span class="day-badge">Day 5 · 7/7 (二)</span>
+    <h2 class="day-title">魔都經典大巡禮，舌尖小吃不繞路</h2>
+    <p class="day-route">市區飯店換宿 ➔ 四行倉庫 ➔ 老弄堂麵館 ➔ 城隍廟/豫園 ➔ 萊萊小籠 ➔ 霸王別姬 ➔ 外灘 ➔ 東泰祥生煎 ➔ 肉串王宵夜</p>
+</div>
+
+<div class="highlight-section">
+    <div class="highlight-title">今日亮點</div>
+    <div class="highlight-box">
+        吃貨靈魂大爆發！今天將全家人的行李無縫轉移至徐家匯景萊飯店。全天行程行雲流水，完美串聯四行倉庫、城隍廟、外灘，並將您指定的**五大上海必吃美食**精準嵌入，動線絕對順路不走回頭路！
+    </div>
+</div>
+
+<div class="section-title">時間軸行程表</div>
+<table class="timeline-table">
+    <thead>
+        <tr>
+            <th class="time-col">時間</th>
+            <th class="spot-col">景點 / 活動</th>
+            <th class="trans-col">交通</th>
+            <th>特色說明</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td class="time-col">09:00-09:40</td>
+            <td class="spot-col">換宿：徐家匯景萊飯店辦理寄存</td>
+            <td class="trans-col"><span class="badge-trans trans-car">計程車</span></td>
+            <td>退房後，5大2小分搭兩輛計程車直奔市中心飯店寄放隨身行李。此飯店地理位置絕佳，極利於市區行程銜接。</td>
+        </tr>
+        <tr>
+            <td class="time-col">10:00-11:30</td>
+            <td class="spot-col">四行倉庫抗戰紀念館</td>
+            <td class="trans-col"><span class="badge-trans trans-car">計程車</span></td>
+            <td>前往參觀極具震撼力的「彈孔牆」。館內充滿歷史人文氣息，長輩特別有共鳴與感觸。</td>
+        </tr>
+        <tr>
+            <td class="time-col">11:30-13:00</td>
+            <td class="spot-col">午餐：老弄堂麵館</td>
+            <td class="trans-col"><span class="badge-trans trans-walk">步行</span></td>
+            <td>位於四行倉庫周邊，安插享用上海在地最具煙火氣的弄堂名店。詳見下方美食指南↓</td>
+        </tr>
+        <tr>
+            <td class="time-col">13:30-16:00</td>
+            <td class="spot-col">上海城隍廟商圈 ＆ 豫園散步</td>
+            <td class="trans-col"><span class="badge-trans trans-car">計程車</span></td>
+            <td>欣賞宏偉的明清仿古建築群與傳統江南園林。此處也是美食密度最高的地方，沿途安排外帶購買指定點心。</td>
+        </tr>
+        <tr>
+            <td class="time-col">16:30-19:30</td>
+            <td class="spot-col">外灘漫步 ＆ 萬國建築群亮燈</td>
+            <td class="trans-col"><span class="badge-trans trans-car">計程車</span></td>
+            <td>沿著黃浦江畔散步。<b>19:00</b> 準時看外灘萬國建築群與對岸「東方明珠」亮燈，拍攝全家福最佳時機。隨後前往黃浦區名店享用生煎包。</td>
+        </tr>
+        <tr>
+            <td class="time-col">20:00-22:00</td>
+            <td class="spot-col">宵夜慶典：肉串王擼串</td>
+            <td class="trans-col"><span class="badge-trans trans-car">計程車</span></td>
+            <td>詳見下方美食指南↓</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="section-title">吃貨導遊美食指南（今日指定五大名店完美嵌入）</div>
+<div class="food-box">
+    <div class="food-item-title"><span class="food-icon">🍴</span> 1. 老弄堂麵館（四行倉庫店）<span class="food-tag">午餐</span></div>
+    <div class="food-desc">上海大眾點評必吃榜常客，滿滿的上海老弄堂傳統風情。</div>
+    <div class="food-tips">💡 <b>招牌菜必點</b>：<span class="text-orange">【蛤蜊豬肝麵】</span>豬肝極為嫩滑毫無異味，蛤蜊鮮甜提味；<span class="text-orange">【蔥油拌麵】</span>濃郁的焦香蔥油緊緊裹住勁道的麵條，長輩小孩都能輕鬆完食。</div>
+</div>
+
+<div class="food-box">
+    <div class="food-item-title"><span class="food-icon">🍴</span> 2. 萊萊小籠 + 3. 霸王別姬（城隍廟/豫園商圈）<span class="food-tag">下午茶小吃</span></div>
+    <div class="food-desc">大眾點評公認的上海小籠包與神級手搖茶天花板組合。</div>
+    <div class="food-tips">💡 <b>招牌菜必點</b>：<span class="text-orange">【萊萊小籠 · 招牌蟹粉小籠】</span>全手工現點現蒸，皮薄如紙，內餡是飽滿的金黃蟹粉，咬開滿滿鮮甜湯汁，吃時記得「先開窗，後喝湯」；<span class="text-orange">【霸王別姬 · 伯牙絕弦】</span>最火的茉莉鮮奶茶，茶香高雅清新，奶味純順解膩，推薦微糖微冰，長輩大讚。</div>
+</div>
+
+<div class="food-box">
+    <div class="food-item-title"><span class="food-icon">🍴</span> 4. 東泰祥生煎館（黃浦特選店）<span class="food-tag">傍晚晚餐</span></div>
+    <div class="food-desc">擁有百年非物質文化遺產傳承的上海半發麵生煎名店。</div>
+    <div class="food-tips">💡 <b>招牌菜必點</b>：<span class="text-orange">【傳統半發麵生煎】</span>生煎底部被烙得金黃焦脆，上半部麵皮蓬鬆吸汁；<span class="text-orange">【黑金魚香生煎】</span>墨魚汁製成的黑色外皮外觀獨特，內餡鮮美，深得小朋友喜愛。</div>
+</div>
+
+<div class="food-box">
+    <div class="food-item-title"><span class="food-icon">🍴</span> 5. 肉串王（在地宵夜天花板）<span class="food-tag">深夜宵夜</span></div>
+    <div class="food-desc">精選傳統炭火烤串，大熱點評必吃榜名店，氣氛熱絡。</div>
+    <div class="food-tips">💡 <b>招牌菜必點</b>：招牌羊肉串、牛肉串油潤多汁、肉質極具彈性；特別為小朋友加點完全不辣的<span class="text-orange">【烤麵包片】</span>與<span class="text-orange">【烤年糕】</span>，外脆內甜，大人再配上一杯冰鎮啤酒，絕佳享受！</div>
+</div>
+
+<div class="tips-box">
+    <div class="tips-box-title">ℹ️ 導遊貼心小叮嚀</div>
+    <ul class="tips-list">
+        <li><b>交通調配車輛</b>：今天市區景點間切換頻繁，5大2小剛好可以坐滿兩輛計程車，定點接送最省力。</li>
+        <li><b>外灘禦寒提醒</b>：黃浦江畔到了傍晚江風較大，請務必幫長輩與小朋友準備一件薄防風外套避免著涼。</li>
+    </ul>
+</div>
+
+
+<div class="day-header">
+    <span class="day-badge">Day 6 · 7/8 (三)</span>
+    <h2 class="day-title">百年交大追光影，裕興記麵香話別</h2>
+    <p class="day-route">徐家匯人文散步 ➔ 裕興記極致饗宴 ➔ 伴手禮採購 ➔ 虹橋機場返台</p>
+</div>
+
+<div class="highlight-section">
+    <div class="highlight-title">今日亮點</div>
+    <div class="highlight-box">
+        最後一天絕不趕路，悠閒漫步百年交通大學紅磚校園與高顏值的徐家匯書院。中午迎來本次行程的壓軸美食「裕興記」，品嚐蘇式麵點的最高巔峰，隨後前往虹橋機場優雅返台。
+    </div>
+</div>
+
+<div class="section-title">時間軸行程表</div>
+<table class="timeline-table">
+    <thead>
+        <tr>
+            <th class="time-col">時間</th>
+            <th class="spot-col">景點 / 活動</th>
+            <th class="trans-col">交通</th>
+            <th>特色說明</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td class="time-col">09:30-11:30</td>
+            <td class="spot-col">交通大學校園 ＆ 徐家匯書院</td>
+            <td class="trans-col"><span class="badge-trans trans-walk">步行</span></td>
+            <td>從飯店步行即達。交大老校門、紅磚老圖書館極具文藝氣息；徐家匯書院建築宏偉、內部藏書豐富，極適合全家室內拍照。</td>
+        </tr>
+        <tr>
+            <td class="time-col">11:30-13:30</td>
+            <td class="spot-col">壓軸大餐：裕興記麵館</td>
+            <td class="trans-col"><span class="badge-trans trans-walk">步行</span></td>
+            <td>徐家匯指標性名店，品嚐蘇式麵點的極致奢華。詳見下方美食指南↓</td>
+        </tr>
+        <tr>
+            <td class="time-col">13:30-15:30</td>
+            <td class="spot-col">網紅伴手禮採購 ＆ 悠閒下午茶</td>
+            <td class="trans-col"><span class="badge-trans trans-walk">步行</span></td>
+            <td>前往淮海中路老字號或商場，採購全台聞名的上海必買經典手信。</td>
+        </tr>
+        <tr>
+            <td class="time-col">15:45-16:30</td>
+            <td class="spot-col">飯店取行李 → 前往虹橋機場</td>
+            <td class="trans-col"><span class="badge-trans trans-car">計程車</span></td>
+            <td>回飯店拿寄放的行李。徐家匯至虹橋機場距離極近，車程約 <b>30-40 分鐘</b>，完美避開下班塞車高峰。</td>
+        </tr>
+        <tr>
+            <td class="time-col">16:40-19:40</td>
+            <td class="spot-col">虹橋機場 T1 航廈辦理登機</td>
+            <td class="trans-col">無</td>
+            <td>提早 3 小時抵達機場，悠閒辦理登機、退稅與免稅店最後巡禮，長輩不需在機場著急奔跑。</td>
+        </tr>
+        <tr>
+            <td class="time-col">19:40-21:45</td>
+            <td class="spot-col">上海虹橋 → 台北桃園</td>
+            <td class="trans-col">無</td>
+            <td>搭乘長榮航空 BR771 航班，安穩返回溫暖的家，結束完美的江南美食家族之旅。</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="section-title">吃貨導遊美食指南</div>
+<div class="food-box">
+    <div class="food-item-title"><span class="food-icon">🍴</span> 裕興記麵館（徐家匯店）<span class="food-tag">午餐</span></div>
+    <div class="food-desc">源自蘇州的百年老字號，以極其精緻的澆頭與細麵聞名於世。</div>
+    <div class="food-tips">💡 <b>極致必點推薦</b>：<span class="text-orange">【招牌三蝦麵】</span>（時令珍品！由人工精細剝製的現炒蝦仁、蝦腦、蝦子，拌入特製蘇式細麵，鮮美直衝腦門）；<span class="text-orange">【兩面黃】</span>（麵條炸至金黃酥脆，淋上熱騰騰的鮮甜澆頭，口感卡滋卡滋，小朋友的最愛）。</div>
+    <div class="food-avoid">🔥 <b>強力提醒（大眾點評優惠）</b>：入座後<b>切勿直接看實體菜單點單</b>！請立即打開手機大眾點評 App，搜索該分店，購買【三蝦麵單人尊享套餐】或【雙人經典兩面黃套餐】代金券，通常可享有 <b>8 折至 8.8 折</b> 優惠，直接為家族省下數百元人民幣！</div>
+</div>
+
+<div class="food-box">
+    <div class="food-item-title"><span class="food-icon">🍴</span> 上海導遊私房伴手禮清單<span class="food-tag">購物</span></div>
+    <div class="food-tips">👍 <span class="text-orange">【國際飯店西餅屋 · 蝴蝶酥】</span>：全上海最火，層層酥脆、奶香濃郁，長輩配茶神物，老少皆愛。</div>
+    <div class="food-tips">👍 <span class="text-orange">【沈大成 · 青糰、條頭糕】</span>：糯米愛好者必買，紅豆沙內餡甜而不膩，當天帶回台灣依然保持軟糯。</div>
+</div>
+
+<div class="tips-box">
+    <div class="tips-box-title">ℹ️ 導遊貼心小叮嚀</div>
+    <ul class="tips-list">
+        <li><b>書院安靜禮儀</b>：徐家匯書院內部需要保持靜音。帶小朋友進入時請引導輕聲細語，或在戶外雄偉的網紅巨型拱門前合影即可。</li>
+        <li><b>蘇式口味調配</b>：裕興記的蘇式麵條湯頭相對台灣口味略微偏甜，若長輩吃不習慣，可主動跟服務員索取「香醋」拌入麵中，風味會更加富有層次。</li>
+    </ul>
+</div>
+
+</body>
+</html>
